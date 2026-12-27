@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 276" width="860" height="276" role="img" aria-label="Aris Candra Muzaffar — I turn unclear briefs into interfaces people use">
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.22); }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring { animation: none; opacity: 0.5; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="275" rx="16" fill="#FAFAF9" stroke="#E7E5E4" />
+  <line x1="36" y1="54" x2="824" y2="54" stroke="#E7E5E4" stroke-width="1" />
+
+  <text x="36" y="34" class="mono" font-size="11.5" font-weight="500" letter-spacing="1.1" fill="#78716C">ARIS CANDRA MUZAFFAR  ·  ARCAN MZ</text>
+
+  <g transform="translate(646, 22)">
+    <circle cx="8" cy="8" r="7" fill="#166534" opacity="0.22" class="pulse-ring" />
+    <circle cx="8" cy="8" r="3.6" fill="#166534" />
+    <text x="22" y="12" class="mono" font-size="11" font-weight="500" letter-spacing="0.4" fill="#57534E">SAMARINDA, ID · UTC+8</text>
+  </g>
+
+  <text x="430" y="218" text-anchor="middle" class="sans" font-size="168" font-weight="800" letter-spacing="18" fill="#111827" opacity="0.045">ARIS</text>
+
+  <g transform="translate(178, 86)">
+    <rect x="0" y="0" width="504" height="50" rx="25" fill="#111827" />
+    <g transform="translate(24, 15)" fill="none" stroke="#A8A29E" stroke-width="2" stroke-linecap="round">
+      <circle cx="8.5" cy="8.5" r="6.5" />
+      <line x1="13.5" y1="13.5" x2="18.5" y2="18.5" />
+    </g>
+    <text x="264" y="30.5" text-anchor="middle" class="sans" font-size="16.5" font-weight="500" letter-spacing="-0.1" fill="#FAFAF9">I turn unclear briefs into interfaces people use</text>
+  </g>
+
+  <text x="430" y="176" text-anchor="middle" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#111827">UI/UX, Front-End &amp; Mobile Builder</text>
+  <text x="430" y="203" text-anchor="middle" class="sans" font-size="14" font-weight="400" fill="#57534E">Information Systems Student at Universitas Mulawarman  ·  Former Design Lead, INFORSA COMINFO</text>
+
+  <line x1="36" y1="230" x2="824" y2="230" stroke="#E7E5E4" stroke-width="1" />
+  <text x="36" y="254" class="mono" font-size="11" fill="#78716C">FOCUS  Web Interfaces  /  Flutter Mobile  /  BI Dashboards</text>
+  <text x="824" y="254" text-anchor="end" class="mono" font-size="11" fill="#166534">5 FEATURED BUILDS ↓</text>
+</svg>
