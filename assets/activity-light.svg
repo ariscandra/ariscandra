@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 222" width="860" height="222" role="img" aria-label="GitHub public activity snapshot for ariscandra: 37 original public repositories and recent pushes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="760" height="232" role="img" aria-label="GitHub public activity snapshot for ariscandra: 37 original public repositories and recent pushes">
   <style>
     .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
   </style>
 
-  <rect x="0.5" y="0.5" width="859" height="221" rx="14" fill="#FAFAF9" stroke="#E7E5E4" />
+  <rect x="0.5" y="0.5" width="759" height="231" rx="14" fill="#FAFAF9" stroke="#E7E5E4" />
 
-  <text x="36" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#78716C">PUBLIC GITHUB SNAPSHOT</text>
-  <text x="824" y="34" text-anchor="end" class="mono" font-size="11" fill="#78716C">AUTO-SYNCED · DEC 2026</text>
-  <line x1="36" y1="48" x2="824" y2="48" stroke="#E7E5E4" stroke-width="1" />
+  <text x="32" y="34" class="mono" font-size="12" font-weight="600" letter-spacing="1.0" fill="#78716C">PUBLIC GITHUB SNAPSHOT</text>
+  <text x="728" y="34" text-anchor="end" class="mono" font-size="11.5" fill="#78716C">AUTO-SYNCED · DEC 2026</text>
+  <line x1="32" y1="48" x2="728" y2="48" stroke="#E7E5E4" stroke-width="1" />
 
-  <line x1="434" y1="62" x2="434" y2="202" stroke="#E7E5E4" stroke-width="1" />
+  <line x1="382" y1="62" x2="382" y2="212" stroke="#E7E5E4" stroke-width="1" />
 
-  <text x="36" y="88" class="sans" font-size="28" font-weight="700" fill="#111827">37</text>
-  <text x="36" y="106" class="sans" font-size="12" fill="#57534E">Original public repos</text>
+  <text x="32" y="92" class="sans" font-size="30" font-weight="700" fill="#111827">37</text>
+  <text x="32" y="112" class="sans" font-size="13" fill="#57534E">Original public repos</text>
 
-  <text x="210" y="88" class="sans" font-size="28" font-weight="700" fill="#166534">Dec 2026</text>
-  <text x="210" y="106" class="sans" font-size="12" fill="#57534E">Latest public push</text>
+  <text x="196" y="92" class="sans" font-size="30" font-weight="700" fill="#166534">Dec 2026</text>
+  <text x="196" y="112" class="sans" font-size="13" fill="#57534E">Latest public push</text>
 
-  <text x="36" y="129" class="mono" font-size="10" font-weight="500" letter-spacing="0.7" fill="#78716C">PRIMARY LANGUAGE SHARE (BY REPO COUNT)</text>
-  <rect x="36" y="138" width="376" height="9" rx="3" fill="#E7E5E4" />
-  <rect x="36.0" y="138" width="89.2" height="9" rx="3" fill="#166534" /><rect x="127.2" y="138" width="77.8" height="9" rx="3" fill="#1F2937" /><rect x="206.9" y="138" width="55.0" height="9" rx="3" fill="#0F766E" /><rect x="263.9" y="138" width="32.2" height="9" rx="3" fill="#475569" /><rect x="298.1" y="138" width="20.8" height="9" rx="3" fill="#78716C" /><rect x="320.8" y="138" width="89.2" height="9" rx="3" fill="#A8A29E" />
-  <circle cx="40" cy="165" r="3.5" fill="#166534" /><text x="50" y="169" class="sans" font-size="12" fill="#57534E">Java <tspan fill="#78716C">24%</tspan></text><circle cx="168" cy="165" r="3.5" fill="#1F2937" /><text x="178" y="169" class="sans" font-size="12" fill="#57534E">Python <tspan fill="#78716C">21%</tspan></text><circle cx="296" cy="165" r="3.5" fill="#0F766E" /><text x="306" y="169" class="sans" font-size="12" fill="#57534E">Dart <tspan fill="#78716C">15%</tspan></text><circle cx="40" cy="188" r="3.5" fill="#475569" /><text x="50" y="192" class="sans" font-size="12" fill="#57534E">JavaScript <tspan fill="#78716C">9%</tspan></text><circle cx="168" cy="188" r="3.5" fill="#78716C" /><text x="178" y="192" class="sans" font-size="12" fill="#57534E">TypeScript <tspan fill="#78716C">6%</tspan></text><circle cx="296" cy="188" r="3.5" fill="#A8A29E" /><text x="306" y="192" class="sans" font-size="12" fill="#57534E">Other <tspan fill="#78716C">24%</tspan></text>
+  <text x="32" y="135" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#78716C">PRIMARY LANGUAGE SHARE (BY REPO COUNT)</text>
+  <rect x="32" y="144" width="328" height="10" rx="3" fill="#E7E5E4" />
+  <rect x="32.0" y="144" width="77.5" height="10" rx="3" fill="#166534" /><rect x="111.5" y="144" width="67.6" height="10" rx="3" fill="#1F2937" /><rect x="181.1" y="144" width="47.7" height="10" rx="3" fill="#0F766E" /><rect x="230.8" y="144" width="27.8" height="10" rx="3" fill="#475569" /><rect x="260.6" y="144" width="17.9" height="10" rx="3" fill="#78716C" /><rect x="280.5" y="144" width="77.5" height="10" rx="3" fill="#A8A29E" />
+  <circle cx="36" cy="173.5" r="4" fill="#166534" /><text x="46" y="178" class="sans" font-size="13" fill="#57534E">Java <tspan fill="#78716C">24%</tspan></text><circle cx="148" cy="173.5" r="4" fill="#1F2937" /><text x="158" y="178" class="sans" font-size="13" fill="#57534E">Python <tspan fill="#78716C">21%</tspan></text><circle cx="260" cy="173.5" r="4" fill="#0F766E" /><text x="270" y="178" class="sans" font-size="13" fill="#57534E">Dart <tspan fill="#78716C">15%</tspan></text><circle cx="36" cy="198.5" r="4" fill="#475569" /><text x="46" y="203" class="sans" font-size="13" fill="#57534E">JS <tspan fill="#78716C">9%</tspan></text><circle cx="148" cy="198.5" r="4" fill="#78716C" /><text x="158" y="203" class="sans" font-size="13" fill="#57534E">TS <tspan fill="#78716C">6%</tspan></text><circle cx="260" cy="198.5" r="4" fill="#A8A29E" /><text x="270" y="203" class="sans" font-size="13" fill="#57534E">Other <tspan fill="#78716C">24%</tspan></text>
 
-  <text x="456" y="68" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#78716C">RECENTLY UPDATED PUBLIC REPOS</text>
-  <text x="456" y="90" class="mono" font-size="12.5" font-weight="600" fill="#111827">instore</text><text x="726" y="90" text-anchor="end" class="sans" font-size="11.5" fill="#57534E">JavaScript</text><text x="824" y="90" text-anchor="end" class="mono" font-size="11.5" fill="#78716C">Dec 2026</text><line x1="456" y1="101" x2="824" y2="101" stroke="#E7E5E4" stroke-width="1" /><text x="456" y="122" class="mono" font-size="12.5" font-weight="600" fill="#111827">atlas-retail</text><text x="726" y="122" text-anchor="end" class="sans" font-size="11.5" fill="#57534E">TypeScript</text><text x="824" y="122" text-anchor="end" class="mono" font-size="11.5" fill="#78716C">May 2026</text><line x1="456" y1="133" x2="824" y2="133" stroke="#E7E5E4" stroke-width="1" /><text x="456" y="154" class="mono" font-size="12.5" font-weight="600" fill="#111827">pa_pab</text><text x="726" y="154" text-anchor="end" class="sans" font-size="11.5" fill="#57534E">Dart</text><text x="824" y="154" text-anchor="end" class="mono" font-size="11.5" fill="#78716C">May 2026</text><line x1="456" y1="165" x2="824" y2="165" stroke="#E7E5E4" stroke-width="1" /><text x="456" y="186" class="mono" font-size="12.5" font-weight="600" fill="#111827">gugu-gaga-mock-quiz</text><text x="726" y="186" text-anchor="end" class="sans" font-size="11.5" fill="#57534E">TypeScript</text><text x="824" y="186" text-anchor="end" class="mono" font-size="11.5" fill="#78716C">May 2026</text>
+  <text x="404" y="70" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#78716C">RECENTLY UPDATED PUBLIC REPOS</text>
+  <text x="404" y="94" class="mono" font-size="13.5" font-weight="600" fill="#111827">instore</text><text x="646" y="94" text-anchor="end" class="sans" font-size="12.5" fill="#57534E">JS</text><text x="728" y="94" text-anchor="end" class="mono" font-size="12.5" fill="#78716C">Dec 2026</text><line x1="404" y1="106" x2="728" y2="106" stroke="#E7E5E4" stroke-width="1" /><text x="404" y="128" class="mono" font-size="13.5" font-weight="600" fill="#111827">atlas-retail</text><text x="646" y="128" text-anchor="end" class="sans" font-size="12.5" fill="#57534E">TS</text><text x="728" y="128" text-anchor="end" class="mono" font-size="12.5" fill="#78716C">May 2026</text><line x1="404" y1="140" x2="728" y2="140" stroke="#E7E5E4" stroke-width="1" /><text x="404" y="162" class="mono" font-size="13.5" font-weight="600" fill="#111827">pa_pab</text><text x="646" y="162" text-anchor="end" class="sans" font-size="12.5" fill="#57534E">Dart</text><text x="728" y="162" text-anchor="end" class="mono" font-size="12.5" fill="#78716C">May 2026</text><line x1="404" y1="174" x2="728" y2="174" stroke="#E7E5E4" stroke-width="1" /><text x="404" y="196" class="mono" font-size="13.5" font-weight="600" fill="#111827">gugu-gaga-mock-quiz</text><text x="646" y="196" text-anchor="end" class="sans" font-size="12.5" fill="#57534E">TS</text><text x="728" y="196" text-anchor="end" class="mono" font-size="12.5" fill="#78716C">May 2026</text>
 </svg>
